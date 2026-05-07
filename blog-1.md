@@ -1,6 +1,6 @@
 # Topic-1: Why 'unkown' is better then '`any`'? Exploring the concept of 'type narrowing'.
 
-### Introduction.
+# Introduction.
 
 We know, the core concept of typescript is based on `Types`. We must strictly mention types of our variables/functions to ensure bug-free clean reliable code. But, in real life scenario sometime's its difficult to define the type of the result & here we use 2 of typescript's inclusive types ``any`` & `unknown`. `any` & `unknown` is basically nearly similar kind of type. Both includes all the other types in them selves so its suitable to use these when we aren't sure about the type. 
 
@@ -39,6 +39,6 @@ else{
 ```
 Here, type `unknown` contains every type from `number/string/object/array/class` but when we specified a type, that block only contains properties of that specific type because here type `unknown` which contains multiple types has narrowed down to a single type. This is called "type narrowing". 
 
-## Conclusion
+# Conclusion
 So in conclution, we can say, to ensure bug free & realible code we should use type '`unknown`' instead of type '`any`' when ever possible.
 
